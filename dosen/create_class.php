@@ -62,7 +62,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
 <body class="bg-gray-100 overflow-x-hidden">
 
-<!-- Mobile Overlay -->
 <div id="sidebarOverlay"
      class="fixed inset-0 bg-black/40 z-40 hidden"
      onclick="closeSidebar()"></div>
@@ -345,7 +344,6 @@ const overlay = document.getElementById('sidebarOverlay');
 
 const isMobile = () => window.innerWidth < 768;
 
-// Menu selalu terbuka di awal, baik di HP maupun laptop
 let sidebarOpen = true;
 
 function openSidebar() {
@@ -376,11 +374,9 @@ menuToggle.addEventListener('click', () => {
 });
 
 window.addEventListener('resize', () => {
-    // Pertahankan status terbuka/tertutup saat ukuran layar berubah
     sidebarOpen ? openSidebar() : closeSidebar();
 });
 
-// Set tampilan awal sesuai status sidebarOpen
 sidebarOpen ? openSidebar() : closeSidebar();
 
 function profileMenu() {

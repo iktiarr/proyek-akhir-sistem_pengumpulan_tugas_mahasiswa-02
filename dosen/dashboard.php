@@ -111,10 +111,6 @@ class="w-full h-full object-cover">
 
 </button>
 
-
-
-<!-- PROFILE POPUP -->
-
 <div id="profileBox"
 class="hidden absolute right-0 top-12 w-[280px] md:w-80 bg-white rounded-2xl shadow-xl border p-5 z-50">
 
@@ -373,7 +369,6 @@ const mainContent = document.getElementById("mainContent");
 
 const isMobile = () => window.innerWidth < 768;
 
-// Menu selalu terbuka di awal, baik di HP maupun laptop
 let sidebarOpen = true;
 
 function openSidebar() {
@@ -408,11 +403,9 @@ overlay.addEventListener("click", () => {
 });
 
 window.addEventListener("resize", () => {
-    // Pertahankan status terbuka/tertutup saat ukuran layar berubah
     sidebarOpen ? openSidebar() : closeSidebar();
 });
 
-// Set tampilan awal sesuai status sidebarOpen
 sidebarOpen ? openSidebar() : closeSidebar();
 
 function profileMenu(){

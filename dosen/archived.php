@@ -367,11 +367,8 @@ const sidebar = document.getElementById("sidebar");
 const overlay = document.getElementById("overlay");
 const mainContent = document.getElementById("mainContent");
 
-
 let sidebarOpen = true;
 
-
-// fungsi buka sidebar
 function openSidebar(){
 
     sidebarOpen = true;
@@ -380,8 +377,6 @@ function openSidebar(){
 
     mainContent.classList.add("md:ml-[240px]");
 
-
-    // hanya HP tampilkan hitam
     if(window.innerWidth < 768){
 
         overlay.classList.remove("hidden");
@@ -390,8 +385,6 @@ function openSidebar(){
 
 }
 
-
-// fungsi tutup sidebar
 function closeSidebar(){
 
     sidebarOpen = false;
@@ -405,8 +398,6 @@ function closeSidebar(){
 
 }
 
-
-// tombol menu
 menuToggle.addEventListener("click",()=>{
 
 
@@ -423,18 +414,12 @@ menuToggle.addEventListener("click",()=>{
 
 });
 
-
-
-// klik area hitam HP
 overlay.addEventListener("click",()=>{
 
     closeSidebar();
 
 });
 
-
-
-// profile dropdown
 function profileMenu(){
 
     document.getElementById("profileBox")
@@ -442,18 +427,12 @@ function profileMenu(){
 
 }
 
-
-
-// resize layar
 window.addEventListener("resize",()=>{
 
 
     if(window.innerWidth >= 768){
 
-
-        // laptop selalu tanpa overlay
         overlay.classList.add("hidden");
-
 
         if(sidebarOpen){
 
@@ -465,9 +444,6 @@ window.addEventListener("resize",()=>{
 
 
     }else{
-
-
-        // HP mengikuti status sidebar
 
         if(sidebarOpen){
 
@@ -484,8 +460,6 @@ window.addEventListener("resize",()=>{
 
 });
 
-
-// kondisi awal
 if(window.innerWidth < 768){
 
     openSidebar();

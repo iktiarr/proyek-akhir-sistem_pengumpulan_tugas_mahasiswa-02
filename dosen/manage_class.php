@@ -525,7 +525,6 @@ document.getElementById('overlay');
 
 const isMobile = () => window.innerWidth < 768;
 
-// Menu selalu terbuka di awal, baik di HP maupun laptop
 let sidebarOpen = true;
 
 function openSidebar() {
@@ -565,12 +564,10 @@ overlay.addEventListener('click', ()=>{
 
 window.addEventListener('resize', ()=>{
 
-    // Pertahankan status terbuka/tertutup saat ukuran layar berubah
     sidebarOpen ? openSidebar() : closeSidebar();
 
 });
 
-// Set tampilan awal sesuai status sidebarOpen
 sidebarOpen ? openSidebar() : closeSidebar();
 
 function profileMenu(){

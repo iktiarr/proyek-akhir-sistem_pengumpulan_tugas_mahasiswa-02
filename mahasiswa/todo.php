@@ -104,18 +104,15 @@ $classes = $classStmt->fetchAll();
 
     <div class="flex items-center gap-4 relative">
 
-
         <button 
         onclick="profileMenu()"
         class="focus:outline-none">
-
 
         <?php if(!empty($_SESSION['photo'])): ?>
 
         <img 
         src="../<?= htmlspecialchars($_SESSION['photo']) ?>"
         class="w-10 h-10 rounded-full object-cover border">
-
 
         <?php else: ?>
 
@@ -125,27 +122,20 @@ $classes = $classStmt->fetchAll();
 
         </div>
 
-
         <?php endif; ?>
 
-
         </button>
-
-
 
         <div id="profileBox"
         class="hidden absolute right-0 top-14 w-72 bg-white rounded-2xl shadow-xl border p-5 z-50">
 
-
         <div class="flex justify-center">
-
 
         <?php if(!empty($_SESSION['photo'])): ?>
 
         <img 
         src="../<?= htmlspecialchars($_SESSION['photo']) ?>"
         class="w-24 h-24 rounded-full object-cover">
-
 
         <?php else: ?>
 
@@ -155,13 +145,9 @@ $classes = $classStmt->fetchAll();
 
         </div>
 
-
         <?php endif; ?>
 
-
         </div>
-
-
 
         <h2 class="text-center text-lg font-semibold mt-3">
 
@@ -169,14 +155,11 @@ $classes = $classStmt->fetchAll();
 
         </h2>
 
-
         <p class="text-center text-gray-500 text-sm">
 
         <?= htmlspecialchars($_SESSION['username']) ?>
 
         </p>
-
-
 
         <a href="profile.php"
 
@@ -186,8 +169,6 @@ $classes = $classStmt->fetchAll();
 
         </a>
 
-
-
         <a href="../logout.php"
 
         class="block text-center mt-3 bg-red-500 text-white rounded-full py-2">
@@ -196,10 +177,7 @@ $classes = $classStmt->fetchAll();
 
         </a>
 
-
-
         </div>
-
 
         </div>
 

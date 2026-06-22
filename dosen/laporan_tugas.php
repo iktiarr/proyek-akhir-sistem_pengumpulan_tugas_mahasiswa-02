@@ -82,8 +82,6 @@ $belum = $total - $sudah;
 
 <div class="max-w-[210mm] mx-auto">
 
-    <!-- Tombol Cetak -->
-
     <div class="flex justify-end mb-4">
 
         <button
@@ -96,13 +94,9 @@ $belum = $total - $sudah;
 
     </div>
 
-    <!-- Area PDF -->
-
     <div
         id="pdf-content"
         class="bg-white p-10">
-
-        <!-- Header Kampus -->
 
         <div class="flex items-center border-b-2 border-black pb-4">
 
@@ -147,8 +141,6 @@ $belum = $total - $sudah;
 
         </div>
 
-        <!-- Judul -->
-
         <div class="text-center mt-6 mb-6">
 
             <h2 class="text-xl font-bold uppercase">
@@ -158,8 +150,6 @@ $belum = $total - $sudah;
             </h2>
 
         </div>
-
-        <!-- Info -->
 
         <div class="mb-6">
 
@@ -186,8 +176,6 @@ $belum = $total - $sudah;
             </table>
 
         </div>
-
-        <!-- Ringkasan -->
 
         <div class="mb-8">
 
@@ -244,8 +232,6 @@ $belum = $total - $sudah;
             </table>
 
         </div>
-
-        <!-- Tabel Rekap -->
 
         <table class="w-full border border-collapse">
 
@@ -390,8 +376,6 @@ $belum = $total - $sudah;
             </tbody>
 
         </table>
-
-        <!-- Footer -->
 
         <div class="mt-8 pt-3 border-t text-sm text-center text-gray-600">
 

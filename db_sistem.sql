@@ -1,5 +1,5 @@
-CREATE DATABASE sistem_penugasan;
-USE sistem_penugasan;
+CREATE DATABASE sistem_penugasan_copy;
+USE sistem_penugasan_copy;
 
 CREATE TABLE users (
     id INT PRIMARY KEY AUTO_INCREMENT,
@@ -145,3 +145,24 @@ ADD material_file VARCHAR(255) NULL;
 
 ALTER TABLE submissions
 ADD submission_link TEXT NULL;
+
+SELECT * FROM users;
+
+SELECT title, DESCRIPTION
+FROM tasks
+WHERE id = 1;
+
+DESCRIBE tasks;
+
+ALTER TABLE users 
+ADD photo VARCHAR(255) NULL;
+
+DESCRIBE users;
+
+SELECT * FROM submissions;
+
+DELETE FROM submissions
+WHERE task_id = 2
+AND student_id = 4;
+
+DESCRIBE tasks;

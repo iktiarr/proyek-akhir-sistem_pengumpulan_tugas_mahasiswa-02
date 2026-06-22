@@ -47,7 +47,6 @@ $tasks->execute([$_SESSION['user_id']]);
 
 <body class="bg-gray-100 overflow-x-hidden">
 
-<!-- Mobile Overlay -->
 <div id="sidebarOverlay"
      class="fixed inset-0 bg-black/40 z-40 hidden"
      onclick="closeSidebar()"></div>
@@ -379,17 +378,14 @@ const overlay     = document.getElementById('sidebarOverlay');
 
 const isMobile = () => window.innerWidth < 768;
 
-// Sidebar selalu terbuka di awal
 let sidebarOpen = true;
 
 function openSidebar() {
     sidebarOpen = true;
     sidebar.classList.remove('-translate-x-full');
     if (isMobile()) {
-        // Di HP: tampilkan overlay gelap, konten tidak bergeser
         overlay.classList.remove('hidden');
     } else {
-        // Di laptop: geser konten ke kanan, tanpa overlay
         overlay.classList.add('hidden');
         mainContent.classList.remove('ml-0');
         mainContent.classList.add('ml-[240px]');
@@ -401,24 +397,20 @@ function closeSidebar() {
     sidebar.classList.add('-translate-x-full');
     overlay.classList.add('hidden');
     if (!isMobile()) {
-        // Di laptop: konten melebar penuh
         mainContent.classList.remove('ml-[240px]');
         mainContent.classList.add('ml-0');
     }
 }
 
-// Inisialisasi tampilan awal
 openSidebar();
 
 menuToggle.addEventListener('click', () => {
     sidebarOpen ? closeSidebar() : openSidebar();
 });
 
-// Saat resize, sesuaikan ulang
 window.addEventListener('resize', () => {
     if (sidebarOpen) {
-        openSidebar(); // re-apply mode yang benar (mobile vs desktop)
-    }
+        openSidebar(); 
 });
 
 function profileMenu() {

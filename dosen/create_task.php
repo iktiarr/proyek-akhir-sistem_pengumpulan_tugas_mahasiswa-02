@@ -100,7 +100,6 @@ if (!empty($_FILES['material_file']['name'])) {
 
 <body class="bg-gray-100 overflow-x-hidden">
 
-<!-- Mobile Overlay -->
 <div id="sidebarOverlay"
      class="fixed inset-0 bg-black/40 z-40 hidden"
      onclick="closeSidebar()"></div>
@@ -454,7 +453,6 @@ const overlay     = document.getElementById("sidebarOverlay");
 
 const isMobile = () => window.innerWidth < 768;
 
-// Sidebar selalu terbuka di awal
 let sidebarOpen = true;
 
 function openSidebar() {
@@ -479,7 +477,6 @@ function closeSidebar() {
     }
 }
 
-// Inisialisasi tampilan awal
 openSidebar();
 
 menuToggle.addEventListener("click", () => {

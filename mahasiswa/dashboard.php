@@ -73,18 +73,15 @@ $classes = $stmt->fetchAll();
 
     <div class="flex items-center gap-4 relative">
 
-
     <button 
     onclick="profileMenu()"
     class="focus:outline-none">
-
 
     <?php if(!empty($_SESSION['photo'])): ?>
 
     <img 
     src="../<?= htmlspecialchars($_SESSION['photo']) ?>"
     class="w-10 h-10 rounded-full object-cover border">
-
 
     <?php else: ?>
 
@@ -94,20 +91,12 @@ $classes = $stmt->fetchAll();
 
     </div>
 
-
     <?php endif; ?>
-
 
     </button>
 
-
-
-    <!-- POPUP PROFILE -->
-
     <div id="profileBox"
     class="hidden absolute right-0 top-14 w-72 bg-white rounded-2xl shadow-xl border p-5 z-50">
-
-
 
     <div class="flex justify-center">
 
@@ -117,7 +106,6 @@ $classes = $stmt->fetchAll();
     src="../<?= htmlspecialchars($_SESSION['photo']) ?>"
     class="w-24 h-24 rounded-full object-cover">
 
-
     <?php else: ?>
 
     <div class="w-24 h-24 rounded-full bg-blue-600 text-white flex items-center justify-center text-4xl">
@@ -126,13 +114,9 @@ $classes = $stmt->fetchAll();
 
     </div>
 
-
     <?php endif; ?>
 
     </div>
-
-
-
 
     <h2 class="text-center text-lg font-semibold mt-3">
 
@@ -140,16 +124,11 @@ $classes = $stmt->fetchAll();
 
     </h2>
 
-
-
     <p class="text-center text-gray-500 text-sm">
 
     <?= htmlspecialchars($_SESSION['username']) ?>
 
     </p>
-
-
-
 
     <a href="profile.php"
 
@@ -158,9 +137,6 @@ $classes = $stmt->fetchAll();
     Manage Profile
 
     </a>
-
-
-
 
     <a href="../logout.php"
 
@@ -377,7 +353,6 @@ const overlay = document.getElementById('overlay');
 
 const isMobile = () => window.innerWidth < 768;
 
-// Menu selalu terbuka di awal, baik di HP maupun laptop
 let sidebarOpen = true;
 
 function openSidebar() {
@@ -417,12 +392,10 @@ overlay.addEventListener('click', ()=>{
 
 window.addEventListener('resize', ()=>{
 
-    // Pertahankan status terbuka/tertutup saat ukuran layar berubah
     sidebarOpen ? openSidebar() : closeSidebar();
 
 });
 
-// Set tampilan awal sesuai status sidebarOpen
 sidebarOpen ? openSidebar() : closeSidebar();
 
 function profileMenu(){

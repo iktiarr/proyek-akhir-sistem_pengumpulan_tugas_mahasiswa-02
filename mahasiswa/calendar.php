@@ -113,14 +113,8 @@ $classes = $classSidebar->fetchAll();
 
         </button>
 
-
-
-        <!-- POPUP PROFILE -->
-
         <div id="profileBox"
         class="hidden absolute right-0 top-14 w-72 bg-white rounded-2xl shadow-xl border p-5 z-50">
-
-
 
         <div class="flex justify-center">
 
@@ -130,7 +124,6 @@ $classes = $classSidebar->fetchAll();
         src="../<?= htmlspecialchars($_SESSION['photo']) ?>"
         class="w-24 h-24 rounded-full object-cover">
 
-
         <?php else: ?>
 
         <div class="w-24 h-24 rounded-full bg-blue-600 text-white flex items-center justify-center text-4xl">
@@ -139,13 +132,9 @@ $classes = $classSidebar->fetchAll();
 
         </div>
 
-
         <?php endif; ?>
 
         </div>
-
-
-
 
         <h2 class="text-center text-lg font-semibold mt-3">
 
@@ -153,16 +142,11 @@ $classes = $classSidebar->fetchAll();
 
         </h2>
 
-
-
         <p class="text-center text-gray-500 text-sm">
 
         <?= htmlspecialchars($_SESSION['username']) ?>
 
         </p>
-
-
-
 
         <a href="profile.php"
 
@@ -172,9 +156,6 @@ $classes = $classSidebar->fetchAll();
 
         </a>
 
-
-
-
         <a href="../logout.php"
 
         class="block text-center mt-3 bg-red-500 text-white rounded-full py-2">
@@ -182,8 +163,6 @@ $classes = $classSidebar->fetchAll();
         Sign out
 
         </a>
-
-
 
         </div>
 
@@ -487,7 +466,6 @@ const overlay = document.getElementById('overlay');
 
 const isMobile = () => window.innerWidth < 768;
 
-// Menu selalu terbuka di awal, baik di HP maupun laptop
 let sidebarOpen = true;
 
 function openSidebar() {
@@ -527,12 +505,10 @@ overlay.addEventListener('click', () => {
 
 window.addEventListener('resize', () => {
 
-    // Pertahankan status terbuka/tertutup saat ukuran layar berubah
     sidebarOpen ? openSidebar() : closeSidebar();
 
 });
 
-// Set tampilan awal sesuai status sidebarOpen
 sidebarOpen ? openSidebar() : closeSidebar();
 
 function profileMenu(){
